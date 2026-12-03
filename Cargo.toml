@@ -1,0 +1,23 @@
+[package]
+name = "nexos-optimatus"
+version = "0.3.2"
+edition = "2021"
+authors = ["David"]
+description = "NexosOptimatus: optimizador propio de Windows 11 con interfaz gráfica, ajustes reversibles y punto de restauración"
+license = "MIT"
+
+[[bin]]
+name = "nexos-optimatus"
+path = "src/main.rs"
+
+[dependencies]
+# Única dependencia: la interfaz gráfica (egui/eframe). Todo lo demás usa la
+# biblioteca estándar y comandos oficiales de Windows (reg, powercfg, PowerShell).
+eframe = "0.37"
+egui_extras = { version = "0.37", features = ["image", "file"] }
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true

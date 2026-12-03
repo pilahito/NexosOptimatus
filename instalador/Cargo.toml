@@ -1,0 +1,22 @@
+[package]
+name = "nexos-instalador"
+version = "0.3.2"
+edition = "2021"
+authors = ["David"]
+description = "Instalador y desinstalador de NexosOptimatus (lleva el programa dentro)"
+license = "MIT"
+publish = false
+
+[[bin]]
+name = "nexos-instalador"
+path = "src/main.rs"
+
+[dependencies]
+# Igual que la app: solo la interfaz gráfica. Copiar archivos, accesos directos y la
+# entrada de «Agregar o quitar programas» se hacen con la biblioteca estándar, reg y PowerShell.
+eframe = "0.37"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
