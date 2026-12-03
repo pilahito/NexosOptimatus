@@ -7,7 +7,7 @@ Un único `.exe` con interfaz gráfica, cambios reversibles y punto de restaurac
 
 Autor: **David** ([@pilahito](https://github.com/pilahito)) · ☕ [Apoya el proyecto en Ko-fi](https://ko-fi.com/pilahito)
 
-![Modos](docs/capturas/modos.png)
+<img src="assets/nexos-window.png" width="100" alt="Icono de NexosOptimatus">
 
 ## Qué hace
 
@@ -26,16 +26,6 @@ Autor: **David** ([@pilahito](https://github.com/pilahito)) · ☕ [Apoya el pro
 | **Lanzador de juegos** | Steam, Epic y Prism Launcher con perfil por juego: prioridad, energía al máximo, pausa de indexación, liberar RAM y argumentos |
 | **Herramientas** | SFC, DISM, comprobar disco, liberar memoria en espera, punto de restauración y accesos a herramientas de Windows |
 | **Configuración** | Idioma (español, English, 中文, Русский), 4 temas y 6 colores de acento, iniciar con Windows, actualizaciones desde GitHub y Ko-fi |
-
-## Capturas
-
-| Panel | Ajustes con su clave técnica |
-|---|---|
-| ![Panel](docs/capturas/panel.png) | ![Ajustes](docs/capturas/ajustes.png) |
-| **Instalar apps (winget)** | **Configuración: idioma, tema y color** |
-| ![Instalar apps](docs/capturas/instalar.png) | ![Configuración](docs/capturas/configuracion.png) |
-
-*Capturas tomadas en una pantalla virtual sin Windows, por eso los medidores aparecen vacíos.*
 
 ## Cómo se usa
 
