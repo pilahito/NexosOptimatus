@@ -31,6 +31,10 @@ Autor: **David** ([@pilahito](https://github.com/pilahito)) · ☕ [Apoya el pro
 
 - Los interruptores **no cambian nada al momento**: quedan *Pendientes* y se aplican todos juntos con **Aplicar cambios (N)**.
 - **Ctrl+K** abre el buscador global de ajustes.
+- En **Herramientas → Diagnóstico de consumo y conexión → Medir ahora** puedes
+  ver los procesos con más CPU y memoria, la actividad del disco y el tráfico
+  por adaptador. También identifica la ruta IPv4 preferida por Windows y mide
+  el ping a la puerta de enlace local. No cambia ajustes ni descarga archivos.
 - La consola inferior muestra cada acción con su hora `[HH:MM:SS]`.
 
 ## Seguridad

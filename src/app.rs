@@ -43,6 +43,7 @@ pub(crate) enum Msg {
     Servicios(HashMap<String, String>),
     Log(String),
     Diag(Box<diagnostico::Diagnostico>),
+    DiagnosticoRendimiento(Box<Result<crate::diagnostico_rendimiento::Informe, String>>),
     Hardware(Vec<hardware::Seccion>),
     Zonas(Vec<limpieza::Zona>),
     Arranque(Vec<arranque::Entrada>),
@@ -112,6 +113,8 @@ pub struct App {
     pub(crate) log: Vec<String>,
     pub(crate) historial: VecDeque<monitor::Muestra>,
     pub(crate) diag: Option<diagnostico::Diagnostico>,
+    pub(crate) diagnostico_rendimiento: Option<Result<crate::diagnostico_rendimiento::Informe, String>>,
+    pub(crate) midiendo_rendimiento: bool,
     pub(crate) hw: Option<Vec<hardware::Seccion>>,
     pub(crate) zonas: Vec<limpieza::Zona>,
     pub(crate) midiendo: bool,
@@ -208,6 +211,8 @@ impl App {
             log: Vec::new(),
             historial: VecDeque::new(),
             diag: None,
+            diagnostico_rendimiento: None,
+            midiendo_rendimiento: false,
             hw: None,
             zonas: limpieza::zonas(),
             midiendo: false,
@@ -312,6 +317,10 @@ impl App {
                     }
                 }
                 Msg::Diag(d) => self.diag = Some(*d),
+                Msg::DiagnosticoRendimiento(r) => {
+                    self.diagnostico_rendimiento = Some(*r);
+                    self.midiendo_rendimiento = false;
+                }
                 Msg::Hardware(h) => self.hw = Some(h),
                 Msg::Zonas(z) => {
                     self.zonas = z;

@@ -10,6 +10,7 @@ mod compresion;
 mod config;
 mod debloat;
 mod diagnostico;
+mod diagnostico_rendimiento;
 mod fps;
 mod hardware;
 mod herramientas;
